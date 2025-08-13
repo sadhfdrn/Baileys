@@ -21,6 +21,10 @@ args = "JavaScript Console App"
 task = "workflow.run"
 args = "node_app"
 
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Demo"
+
 [[workflows.workflow]]
 name = "JavaScript Console App"
 author = "agent"
@@ -39,3 +43,14 @@ author = "agent"
 [[workflows.workflow.tasks]]
 task = "shell.exec"
 args = "node index.js"
+
+[[workflows.workflow]]
+name = "Demo"
+author = "agent"
+
+[workflows.workflow.metadata]
+outputType = "console"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "node demo.js"
